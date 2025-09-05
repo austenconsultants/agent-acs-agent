@@ -1,9 +1,30 @@
 {
   "service": "ACS-Manager",
-  "database": {
-    "host": "10.152.0.76",
-    "database": "acs_context_db",
-    "shared_access": ["user_memory", "conversations", "knowledge_base", "software_catalog", "software_docs"]
+  "version": "2.0",
+  "database_connections": {
+    "primary": {
+      "host": "10.152.0.76",
+      "port": 5432,
+      "database": "acs_context_db",
+      "user": "acs_chat_user",
+      "password": "chatdb123"
+    },
+    "knowledge_base": {
+      "database": "acs_context_db",
+      "tables": ["user_memory", "conversations", "knowledge_base", "software_catalog", "software_docs"],
+      "tablespace": "acs_knowledge",
+      "access": "read_write"
+    }
   },
-  "expertise": {"PostgreSQL": 8, "Docker": 6, "Node.js": 7}
+  "capabilities": {
+    "orchestration": true,
+    "knowledge_routing": true,
+    "project_management": true,
+    "can_query_all_agents": true
+  },
+  "expertise_level": {
+    "PostgreSQL": 8,
+    "Docker": 6,
+    "Node.js": 7
+  }
 }
