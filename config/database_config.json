@@ -1,0 +1,9 @@
+{
+  "service": "ACS-Manager",
+  "database": {
+    "host": "10.152.0.76",
+    "database": "acs_context_db",
+    "shared_access": ["user_memory", "conversations", "knowledge_base", "software_catalog", "software_docs"]
+  },
+  "expertise": {"PostgreSQL": 8, "Docker": 6, "Node.js": 7}
+}
